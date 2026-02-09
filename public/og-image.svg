@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F7F5EF"/>
+  <circle cx="1020" cy="110" r="200" fill="#E9B35E" fill-opacity="0.35"/>
+  <circle cx="180" cy="120" r="130" fill="#91B4AC" fill-opacity="0.4"/>
+  <rect x="80" y="80" width="1040" height="470" rx="44" fill="#111C21"/>
+  <text x="140" y="280" fill="#FFFDF7" font-family="Georgia,serif" font-size="82" font-weight="700">Balance &amp; Mc Hair</text>
+  <text x="140" y="358" fill="#E4DCCB" font-family="Arial,sans-serif" font-size="42">Friseursalon in Lyssach</text>
+  <text x="140" y="430" fill="#E9B35E" font-family="Arial,sans-serif" font-size="34">Damen • Herren • Kinder</text>
+</svg>
